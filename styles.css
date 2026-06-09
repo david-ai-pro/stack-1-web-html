@@ -1,0 +1,109 @@
+/* ---------------------------------------------------
+   Plantilla de estilos — Stack 1 (HTML + CSS + JS)
+   Empieza aquí. Cuando trabajes con Claude, le pides
+   los cambios y él edita este archivo por ti.
+   --------------------------------------------------- */
+
+:root {
+  /* Colores base — cámbialos por los de tu marca */
+  --color-fondo: #fdfdfb;
+  --color-texto: #16151a;
+  --color-suave: #56535e;
+  --color-acento: #7c5cfc;
+  --color-borde: #e7e4dd;
+
+  /* Tipografías */
+  --font-titulos: 'Georgia', serif;
+  --font-cuerpo: system-ui, -apple-system, sans-serif;
+
+  /* Tamaños */
+  --ancho-max: 720px;
+  --radio: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--font-cuerpo);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+header, main, footer {
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
+  padding-top: 80px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--color-borde);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-titulos);
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 2.6rem;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--color-suave);
+  margin-bottom: 14px;
+}
+
+main {
+  padding-top: 60px;
+  padding-bottom: 80px;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+footer {
+  padding: 30px 24px;
+  border-top: 1px solid var(--color-borde);
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-suave);
+}
+
+a {
+  color: var(--color-acento);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-acento);
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  header { padding-top: 50px; }
+}
